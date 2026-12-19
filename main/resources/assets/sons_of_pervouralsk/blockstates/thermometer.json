@@ -1,0 +1,154 @@
+{
+  "variants": {
+    "alert=false,facing=north,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0"
+    },
+    "alert=false,facing=east,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0",
+      "y": 90
+    },
+    "alert=false,facing=south,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0",
+      "y": 180
+    },
+    "alert=false,facing=west,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0",
+      "y": 270
+    },
+    "alert=true,facing=north,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0a"
+    },
+    "alert=true,facing=east,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0a",
+      "y": 90
+    },
+    "alert=true,facing=south,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0a",
+      "y": 180
+    },
+    "alert=true,facing=west,heat=0": {
+      "model": "sons_of_pervouralsk:block/thermometer_0a",
+      "y": 270
+    },
+    "alert=false,facing=north,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1"
+    },
+    "alert=false,facing=east,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1",
+      "y": 90
+    },
+    "alert=false,facing=south,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1",
+      "y": 180
+    },
+    "alert=false,facing=west,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1",
+      "y": 270
+    },
+    "alert=true,facing=north,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1a"
+    },
+    "alert=true,facing=east,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1a",
+      "y": 90
+    },
+    "alert=true,facing=south,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1a",
+      "y": 180
+    },
+    "alert=true,facing=west,heat=1": {
+      "model": "sons_of_pervouralsk:block/thermometer_1a",
+      "y": 270
+    },
+    "alert=false,facing=north,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2"
+    },
+    "alert=false,facing=east,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2",
+      "y": 90
+    },
+    "alert=false,facing=south,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2",
+      "y": 180
+    },
+    "alert=false,facing=west,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2",
+      "y": 270
+    },
+    "alert=true,facing=north,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2a"
+    },
+    "alert=true,facing=east,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2a",
+      "y": 90
+    },
+    "alert=true,facing=south,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2a",
+      "y": 180
+    },
+    "alert=true,facing=west,heat=2": {
+      "model": "sons_of_pervouralsk:block/thermometer_2a",
+      "y": 270
+    },
+    "alert=false,facing=north,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3"
+    },
+    "alert=false,facing=east,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3",
+      "y": 90
+    },
+    "alert=false,facing=south,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3",
+      "y": 180
+    },
+    "alert=false,facing=west,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3",
+      "y": 270
+    },
+    "alert=true,facing=north,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3a"
+    },
+    "alert=true,facing=east,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3a",
+      "y": 90
+    },
+    "alert=true,facing=south,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3a",
+      "y": 180
+    },
+    "alert=true,facing=west,heat=3": {
+      "model": "sons_of_pervouralsk:block/thermometer_3a",
+      "y": 270
+    },
+    "alert=false,facing=north,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4"
+    },
+    "alert=false,facing=east,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4",
+      "y": 90
+    },
+    "alert=false,facing=south,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4",
+      "y": 180
+    },
+    "alert=false,facing=west,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4",
+      "y": 270
+    },
+    "alert=true,facing=north,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4a"
+    },
+    "alert=true,facing=east,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4a",
+      "y": 90
+    },
+    "alert=true,facing=south,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4a",
+      "y": 180
+    },
+    "alert=true,facing=west,heat=4": {
+      "model": "sons_of_pervouralsk:block/thermometer_4a",
+      "y": 270
+    }
+  }
+}

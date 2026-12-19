@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "sons_of_pervouralsk",
+  "version": "${version}",
+  "name": "SONS OF PERVOURALSK",
+  "description": "Кооперативный мод про баню, печь, алкоголь и четырёх друзей. Играть только с друзьями.",
+  "authors": [
+    "Sons of Pervouralsk"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.sonsofpervouralsk.SonsOfPervouralsk"
+    ],
+    "client": [
+      "ru.sonsofpervouralsk.client.SonsClient"
+    ]
+  },
+  "mixins": [
+    "sons_of_pervouralsk.mixins.json",
+    {
+      "config": "sons_of_pervouralsk.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

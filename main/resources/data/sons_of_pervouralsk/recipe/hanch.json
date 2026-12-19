@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:fern",
+    "minecraft:fern",
+    "minecraft:dried_kelp"
+  ],
+  "result": {
+    "id": "sons_of_pervouralsk:hanch",
+    "count": 2
+  }
+}

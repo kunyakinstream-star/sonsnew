@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:logs"
+  ],
+  "result": {
+    "id": "sons_of_pervouralsk:firewood",
+    "count": 4
+  }
+}

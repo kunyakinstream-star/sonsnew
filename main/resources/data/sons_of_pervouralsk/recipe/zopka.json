@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "sons_of_pervouralsk:cigarettes",
+    "sons_of_pervouralsk:hanch"
+  ],
+  "result": {
+    "id": "sons_of_pervouralsk:zopka",
+    "count": 1
+  }
+}

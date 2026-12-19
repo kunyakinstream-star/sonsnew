@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:baked_potato",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "sons_of_pervouralsk:chips",
+    "count": 2
+  }
+}

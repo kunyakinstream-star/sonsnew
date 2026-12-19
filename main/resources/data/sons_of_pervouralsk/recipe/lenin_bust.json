@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    " S ",
+    "SSS"
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "S": "minecraft:stone"
+  },
+  "result": {
+    "id": "sons_of_pervouralsk:lenin_bust",
+    "count": 1
+  }
+}

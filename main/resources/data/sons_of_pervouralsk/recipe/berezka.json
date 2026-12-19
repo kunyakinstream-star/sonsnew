@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:potato",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "sons_of_pervouralsk:berezka",
+    "count": 1
+  }
+}
